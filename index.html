@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta [basic SEO and responsive] -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Lost pet alert and contact page" />
+
+  <!-- Google Fonts [Inter + Playfair Display] -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <title>Lost Pet [MISSING: Luna]</title>
+</head>
+<body>
+  <!-- Header [logo + navigation] -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo [text logo, swap for <img> if you have one] -->
+      <a href="#top" class="logo" aria-label="Lost Pet home">FindLuna</a>
+
+      <!-- Navigation [in-page anchors] -->
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="#details">Details</a></li>
+          <li><a href="#last-seen">Last seen</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="top">
+    <!-- Hero section [image + headline + CTA link] -->
+    <section class="hero" aria-label="Hero">
+      <!-- Replace with your own image in /assets -->
+      <img src="assets/luna.jpg" alt="Photo of Luna the tabby cat with a blue collar" class="hero-image" />
+      <div class="hero-content container">
+        <h1>MISSING PET [Luna]</h1>
+        <p>Friendly tabby cat. Blue collar with silver fish tag. Microchipped.</p>
+        <a class="btn" href="#contact">Report a sighting</a>
+      </div>
+    </section>
+
+    <!-- Details section [paragraph + list + anchors] -->
+    <section id="details" class="section container" aria-labelledby="details-heading">
+      <h2 id="details-heading">Pet details</h2>
+      <p>Please help us find Luna. She is gentle but may be anxious. Do not chase. Crouch and call softly.</p>
+
+      <!-- Unordered list [requirement: list element] -->
+      <ul class="info-list">
+        <li><strong>Name</strong> [Luna]</li>
+        <li><strong>Species</strong> [Cat]</li>
+        <li><strong>Breed</strong> [Tabby mix]</li>
+        <li><strong>Age</strong> [3 years]</li>
+        <li><strong>Color</strong> [Brown and gray stripes, white chin]</li>
+        <li><strong>Collar</strong> [Blue nylon with silver fish tag]</li>
+        <li><strong>ID</strong> [Microchipped]</li>
+        <li><strong>Reward</strong> [Yes]</li>
+      </ul>
+
+      <!-- External anchor [requirement: anchor element] -->
+      <p>
+        You can print a flyer from our
+        <a href="https://example.com/luna-flyer.pdf" target="_blank" rel="noopener">downloadable poster</a>.
+      </p>
+    </section>
+
+    <!-- Last seen section [second section element] -->
+    <section id="last-seen" class="section section-alt" aria-labelledby="last-heading">
+      <div class="container">
+        <h2 id="last-heading">Last seen</h2>
+        <p>
+          Area: Laugavegur and Klapparstígur intersection [Reykjavík]. Date: 15 August 2025 at 19:30.
+          Likely hiding under cars, porches, or in sheds. Check warm and quiet places.
+        </p>
+        <ul class="info-list">
+          <li><strong>Behavior</strong> [Responds to soft whistles. Likes treats in a shaking pouch.]</li>
+          <li><strong>Distinctive mark</strong> [Small notch on left ear.]</li>
+          <li><strong>Contact if seen</strong> [See below. Share location pin if possible.]</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer [contact info] -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="container footer-grid" id="contact">
+      <!-- Contact info [requirement] -->
+      <div>
+        <h3>Contact</h3>
+        <p>
+          <a href="tel:+3545550000">+354 555 0000</a><br />
+          <a href="mailto:findluna@example.com">findluna@example.com</a><br />
+          <a class="btn btn-outline" href="https://maps.google.com/?q=Laugavegur,+Reykjavík" target="_blank" rel="noopener">Area map</a>
+        </p>
+      </div>
+
+      <!-- Quick tips -->
+      <div>
+        <h3>What to do</h3>
+        <ul class="social">
+          <li>Do not chase</li>
+          <li>Take a photo if safe</li>
+          <li>Call or email at once</li>
+        </ul>
+      </div>
+
+      <!-- Social links [anchors with hover state] -->
+      <div>
+        <h3>Share</h3>
+        <ul class="social">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://nextdoor.com" target="_blank" rel="noopener">Nextdoor</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-base">
+      <small>© <span id="year"></span> FindLuna. All rights reserved.</small>
+    </div>
+
+    <!-- Tiny helper script [current year only] -->
+    <script>
+      // Set current year in footer [progressive enhancement]
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
